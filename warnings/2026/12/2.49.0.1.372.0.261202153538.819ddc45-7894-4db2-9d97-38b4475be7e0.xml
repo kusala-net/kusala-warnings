@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261202153538.819ddc45-7894-4db2-9d97-38b4475be7e0</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-02T15:35:38+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Yellow Fog</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-02T15:35:38+00:00</effective>
+    <onset>2026-12-02T20:00:00+00:00</onset>
+    <expires>2026-12-03T10:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Status Yellow - Fog warning for Carlow, Cavan, Galway, Kildare, Kilkenny, Laois, Leitrim, Longford, Meath, Monaghan, Offaly, Roscommon, Tipperary, Westmeath</headline>
+    <description>&lt;p&gt;Patches of fog and freezing fog.&lt;/p&gt;&lt;p&gt;Potential impacts:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Poor visibility.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Hazardous travelling conditions.&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>4; Fog</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>Carlow, Cavan, Galway, Kildare, Kilkenny, Laois, Leitrim, Longford, Meath, Monaghan, Offaly, Roscommon, Tipperary, Westmeath</areaDesc>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI15</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI18</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI12</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI14</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI29</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI01</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI23</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI10</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI21</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI02</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI13</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI24</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI22</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI26</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
