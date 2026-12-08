@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261208113754.0d7146e8-9598-4f9b-936c-96db2619e5c5</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-08T11:37:54+00:00</sent>
+  <status>Actual</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <references>forecasts@met.ie,2.49.0.1.372.0.261208080308.b616b14e-c273-4e61-9bbe-5bd383d246df,0001-01-01T00:00:00-00:01</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Small Craft</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-07T06:51:06+00:00</effective>
+    <onset>2026-12-08T10:00:00+00:00</onset>
+    <expires>2026-12-09T06:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Small Craft warning from Slyne Head to Fair Head to Wicklow Head</headline>
+    <description>&lt;p&gt;Southwest winds veering west will reach force 6 or higher at times.&lt;/p&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>1; Wind</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>From Slyne Head to Fair Head to Wicklow Head</areaDesc>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI822</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI806</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI819</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI820</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI821</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI807</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI808</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI810</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI805</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI809</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
