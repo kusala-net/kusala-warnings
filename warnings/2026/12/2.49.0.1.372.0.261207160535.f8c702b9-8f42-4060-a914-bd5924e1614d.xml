@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261207160535.f8c702b9-8f42-4060-a914-bd5924e1614d</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-07T16:05:35+00:00</sent>
+  <status>Actual</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <references>forecasts@met.ie,2.49.0.1.372.0.261207065106.fe11e91c-6f3e-434e-9be6-f96fe1ad5b26,0001-01-01T00:00:00-00:01</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Small Craft</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-07T06:51:06+00:00</effective>
+    <onset>2026-12-08T11:00:00+00:00</onset>
+    <expires>2026-12-09T06:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Small Craft warning from Erris Head to Fair Head to Howth Head</headline>
+    <description>&lt;p&gt;Southwest winds veering west will reach force 6 at times.&lt;/p&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>1; Wind</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>From Erris Head to Fair Head to Howth Head</areaDesc>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI822</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI806</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI820</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI821</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI807</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI808</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI805</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI809</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
