@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261217083732.5e1873ff-4fc1-401e-ac8f-1a03091bd707</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-17T08:37:32+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Yellow Gale</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-17T08:37:32+00:00</effective>
+    <onset>2026-12-18T00:01:00+00:00</onset>
+    <expires>2026-12-18T04:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Status Yellow - Marine Gale warning from Mizen Head to Valentia to Slyne Head</headline>
+    <description>&lt;p&gt;West to northwest winds will reach gale force 8 at times&lt;/p&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>1; Wind</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>From Mizen Head to Valentia to Slyne Head</areaDesc>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI817</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI816</value>
+      </geocode>
+      <geocode>
+        <valueName>EMMA_ID</valueName>
+        <value>EI818</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
