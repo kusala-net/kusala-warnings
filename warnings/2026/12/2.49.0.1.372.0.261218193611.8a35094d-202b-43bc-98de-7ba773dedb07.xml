@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261218193611.8a35094d-202b-43bc-98de-7ba773dedb07</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-18T19:36:11+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Yellow Wind</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-18T19:36:11+00:00</effective>
+    <onset>2026-12-18T19:40:00+00:00</onset>
+    <expires>2026-12-18T23:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Status Yellow - Wind warning for Waterford, Wexford</headline>
+    <description>&lt;p&gt;Strong and gusty southerly winds, especially along coasts.&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Be aware of potential impacts:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Debris, loose objects displaced&lt;/li&gt;&lt;li&gt;Difficult driving and cycling conditions&lt;/li&gt;&lt;/ul&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>1; Wind</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>Waterford, Wexford</areaDesc>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI30</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI27</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
