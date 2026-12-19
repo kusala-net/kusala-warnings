@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261219084903.53010837-00b0-469f-abdf-0fe03e4f4ede</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-19T08:49:03+00:00</sent>
+  <status>Actual</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <references>forecasts@met.ie,2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463,2026-12-18T10:47:37+00:00</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Yellow Wind</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-18T10:47:37+00:00</effective>
+    <onset>2026-12-19T17:00:00+00:00</onset>
+    <expires>2026-12-20T05:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Status Yellow - Wind warning for Clare, Donegal, Galway, Kerry, Mayo, Sligo</headline>
+    <description>&lt;p&gt;Strong northerly winds, especially strong along coastal and exposed areas.&lt;/p&gt;&lt;p&gt;Be aware of potential impacts:&lt;/p&gt;&lt;p&gt;&amp;bull; Debris, loose objects displaced&lt;/p&gt;&lt;p&gt;&amp;bull; Difficult travelling conditions&lt;/p&gt;&lt;p&gt;&amp;bull; Large coastal waves&lt;/p&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>1; Wind</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>Clare, Donegal, Galway, Kerry, Mayo, Sligo</areaDesc>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI10</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI20</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI03</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI11</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI25</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI06</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
