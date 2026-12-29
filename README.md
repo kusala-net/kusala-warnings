@@ -4,7 +4,7 @@ An archive of Met Éireann weather warnings and sea area forecasts, collected
 to help design how Kusala Weather shows marine warnings, and to audit the
 warnings and forecasts against each other.
 
-Every hour (GitHub often runs it late or skips a run) a GitHub Actions job (`.github/workflows/collect.yml`) reads
+Every 6 hours (GitHub often runs it late or skips a run) a GitHub Actions job (`.github/workflows/collect.yml`) reads
 Met Éireann's warnings RSS feed (https://www.met.ie/warningsxml/rss.xml).
 It downloads each new CAP warning file it finds and commits it. It also saves
 the current sea area forecast

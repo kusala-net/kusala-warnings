@@ -2,10 +2,8 @@ name: Collect Met Éireann warnings and forecasts
 
 on:
   schedule:
-    # Hourly, off the hour to avoid GitHub's busiest minutes. The sea area
-    # feed holds only the current forecast, replaced several times a day, and
-    # GitHub starts scheduled runs late or skips them, so ask often.
-    - cron: "17 * * * *"
+    # Every 6 hours, off the hour to avoid GitHub's busiest minutes.
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:
