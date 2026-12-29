@@ -1,9 +1,11 @@
-name: Collect Met Éireann warnings
+name: Collect Met Éireann warnings and forecasts
 
 on:
   schedule:
-    # Every 6 hours, off the hour to avoid GitHub's busiest minutes.
-    - cron: "17 */6 * * *"
+    # Hourly, off the hour to avoid GitHub's busiest minutes. The sea area
+    # feed holds only the current forecast, replaced several times a day, and
+    # GitHub starts scheduled runs late or skips them, so ask often.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,16 +24,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch new warnings
+      - name: Fetch new warnings and forecasts
         run: python collect.py
       - name: Commit any new files
+        # Even if one source failed, keep what the other gave.
+        if: ${{ !cancelled() }}
         run: |
-          git add -A warnings index.csv 2>/dev/null || true
+          git add -A .
           if git diff --cached --quiet; then
             echo "Nothing new"
             exit 0
           fi
           git config user.name "warnings-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "New warnings $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "New data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

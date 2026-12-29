@@ -1,0 +1,36 @@
+{
+    "sea-area-forecast": {
+        "title": "SEA AREA FORECAST",
+        "until":  "2026-12-30T18:00:00+00:00",
+        "issued": "2026-12-29T17:30:00+00:00",
+        "gale-warning": "yes",
+        "small-craft-warning": "yes",
+        "met-sit": {
+            "issued": "1730",
+            "head": "Meteorological Situation at 1730",
+            "text": "Ireland lies in a fresh to near gale force southwest to west airflow between an anticyclone of 1033hPa, centred near the Azores, and a depression of 983hPa centred southwest of Iceland."
+        },
+        "areas": [
+                            {
+                    "area": "for Roches Point to Slyne Head to Fair Head",
+                    "wind": "Southwest to west force 6 to gale force 8 and gusty imminent. Veering northwest by the end of the period.",
+                    "weather": "Cloudy to fair with scattered showers. Chance of hail and thunderstorms later.",
+                    "visibility": "Reducing moderate or poor in precipitation, otherwise good."
+                },                            {
+                    "area": "for Fair Head to Howth Head to Roches Point and for the Irish Sea",
+                    "wind": "Southwest force 5 to 7 and gusty. Soon increasing force 6 or 7 and gusty. Becoming westerly and decreasing force 5 or 6 by the end of the period.",
+                    "weather": "Cloudy to fair with scattered showers. Chance of hail and thunderstorms later.",
+                    "visibility": "Reducing moderate or poor in precipitation, otherwise good."
+                }                    ],
+        "outlook": {
+            "outlook-time": "2026-12-31T18:00:00+00:00",
+            "head": "Outlook for a further 24 hours until Thursday 31/12/2026 18:00",
+            "text": "Mostly strong to gale force and gusty west or northwest winds, decreasing fresh to near gale force and gusty by the end of the period. Weather: Cloudy to fair with scattered showers. Hail and thunderstorms possible, especially in the west and north. Becoming cloudy in the southwest by the end of the period."
+        },
+        "swell": "yes",
+        "swell_text":"On southwestern, western and northwestern coasts."
+
+    }
+}
+
+

@@ -1,25 +1,35 @@
 #!/usr/bin/env python3
-"""Archive Met Éireann warnings (CAP XML) for Kusala Weather design work.
+"""Archive Met Éireann warnings (CAP XML) and sea area forecasts (JSON) for
+Kusala Weather design work and audits.
 
 Reads the public warnings RSS feed, downloads every CAP file it links to that
-we haven't saved yet, and keeps an index of them. Run on a schedule (see
+we haven't saved yet, and keeps an index of them. Then saves the current sea
+area forecast, if it's new or its content has changed. Run on a schedule (see
 .github/workflows/collect.yml). Standard library only.
 
-Saved as:  warnings/YYYY/MM/<identifier>.xml   (exactly as published)
-Index:     index.csv  (one row per warning, newest last)
+Saved as:  warnings/YYYY/MM/<identifier>.xml          (exactly as published)
+           forecasts/YYYY/MM/<issued>-<hash>.json     (exactly as published)
+Indexes:   index.csv            (one row per warning, newest last)
+           forecasts-index.csv  (one row per forecast, newest last)
 
-Source: Met Éireann, https://www.met.ie/warnings. Licence: Met Éireann open
+Source: Met Éireann, https://www.met.ie/warnings and
+https://www.met.ie/forecasts/sea-area. Licence: Met Éireann open
 data licence (CC BY 4.0 with conditions). Files are stored unmodified.
 """
 import csv
+import hashlib
+import json
 import os
 import sys
 import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 RSS_URL = "https://www.met.ie/warningsxml/rss.xml"
+SEA_AREA_URL = "https://www.met.ie/Open_Data/json/Met-Sea-area.json"
 USER_AGENT = "KusalaWeather-warnings-archive/1.0 (weather@kusala.net)"
 CAP_NS = {"cap": "urn:oasis:names:tc:emergency:cap:1.2"}
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -27,14 +37,23 @@ WARNINGS_DIR = os.path.join(ROOT, "warnings")
 INDEX = os.path.join(ROOT, "index.csv")
 FIELDS = ["identifier", "sent", "msgType", "event", "level", "onset", "expires",
           "areaDesc", "emma_ids", "marine", "headline", "file"]
+FORECASTS_DIR = os.path.join(ROOT, "forecasts")
+FORECASTS_INDEX = os.path.join(ROOT, "forecasts-index.csv")
+FORECAST_FIELDS = ["issued", "until", "published", "collected", "gale_warning",
+                   "small_craft_warning", "swell", "swell_text", "areas",
+                   "sha256", "file"]
 
 
 def fetch(url):
+    return fetch_with_headers(url)[0]
+
+
+def fetch_with_headers(url):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
-                return resp.read()
+                return resp.read(), resp.headers
         except (urllib.error.URLError, TimeoutError) as e:
             if attempt == 2:
                 raise
@@ -93,7 +112,63 @@ def known_ids():
         return {r["identifier"] for r in csv.DictReader(f)}
 
 
-def main():
+def append_rows(index, fields, rows):
+    write_header = not os.path.exists(index)
+    with open(index, "a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        if write_header:
+            w.writeheader()
+        w.writerows(rows)
+
+
+def utc_iso(when):
+    return when.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+
+def summarise_forecast(data):
+    fc = json.loads(data)["sea-area-forecast"]
+    return {"issued": fc.get("issued") or "",
+            "until": fc.get("until") or "",
+            "gale_warning": fc.get("gale-warning", ""),
+            "small_craft_warning": fc.get("small-craft-warning", ""),
+            "swell": fc.get("swell", ""),
+            "swell_text": fc.get("swell_text", ""),
+            "areas": " | ".join(a.get("area", "") for a in fc.get("areas") or [])}
+
+
+def collect_forecast():
+    """Save the current sea area forecast unless we already have this content.
+
+    Told apart by content, not issue time, so a correction published under the
+    same issue time is kept as well.
+    """
+    data, headers = fetch_with_headers(SEA_AREA_URL)
+    digest = hashlib.sha256(data).hexdigest()
+    if os.path.exists(FORECASTS_INDEX):
+        with open(FORECASTS_INDEX, newline="", encoding="utf-8") as f:
+            if any(r["sha256"] == digest for r in csv.DictReader(f)):
+                print("0 new forecast(s)")
+                return
+    row = summarise_forecast(data)
+    if row["issued"]:
+        issued = datetime.fromisoformat(row["issued"]).astimezone(timezone.utc)
+        sub, stamp = issued.strftime("%Y/%m"), issued.strftime("%Y-%m-%dT%H%MZ")
+    else:
+        sub, stamp = "unknown/00", "unknown"
+    modified = headers.get("Last-Modified")
+    rel = f"forecasts/{sub}/{stamp}-{digest[:8]}.json"
+    row.update(published=utc_iso(parsedate_to_datetime(modified)) if modified else "",
+               collected=utc_iso(datetime.now(timezone.utc)),
+               sha256=digest, file=rel)
+    path = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "wb") as f:
+        f.write(data)
+    append_rows(FORECASTS_INDEX, FORECAST_FIELDS, [row])
+    print(f"1 new forecast(s): issued {row['issued']}")
+
+
+def collect_warnings():
     rss = fetch(RSS_URL)
     known = known_ids()
     new_rows = []
@@ -122,14 +197,20 @@ def main():
         print(f"saved {row.get('marine')} {row.get('level')} {row.get('headline')}")
     if new_rows:
         new_rows.sort(key=lambda r: r.get("sent", ""))
-        write_header = not os.path.exists(INDEX)
-        with open(INDEX, "a", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
-            if write_header:
-                w.writeheader()
-            w.writerows(new_rows)
+        append_rows(INDEX, FIELDS, new_rows)
     print(f"{len(new_rows)} new warning(s)")
 
 
+def main():
+    failed = False
+    for collect in (collect_warnings, collect_forecast):
+        try:
+            collect()
+        except Exception as e:  # one source failing shouldn't stop the other
+            print(f"{collect.__name__} failed: {type(e).__name__}: {e}", file=sys.stderr)
+            failed = True
+    return 1 if failed else 0
+
+
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
