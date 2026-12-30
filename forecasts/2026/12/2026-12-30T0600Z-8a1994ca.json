@@ -1,0 +1,36 @@
+{
+    "sea-area-forecast": {
+        "title": "SEA AREA FORECAST",
+        "until":  "2026-12-31T06:00:00+00:00",
+        "issued": "2026-12-30T06:00:00+00:00",
+        "gale-warning": "yes",
+        "small-craft-warning": "yes",
+        "met-sit": {
+            "issued": "0600",
+            "head": "Meteorological Situation at 0600",
+            "text": "A depression of 979hPa centred to the northwest of Scotland generates a fresh to gale force westerly airflow across Ireland."
+        },
+        "areas": [
+                            {
+                    "area": "for Malin Head to Carnsore Point to Roches Point and for the Irish Sea",
+                    "wind": "West to southwest force 6 or 7. Soon decreasing west force 5 or 6. Later becoming west force 6 or 7 and occasionally gale force 8. Veering northwesterly by the end of the period. ",
+                    "weather": "Cloudy to fair with scattered showers. Heavy at times with the chance of hail or isolated thunder.",
+                    "visibility": "Reducing moderate or poor in precipitation. "
+                },                            {
+                    "area": "for Roches Point to Slyne Head to Malin Head",
+                    "wind": "Westerly force 6 or 7, occasionally gale force 8 imminent. Soon veering west to northwest force 6 to 8. Later increasing northwest force 7 to gale force 8. ",
+                    "weather": "Cloudy to fair with scattered showers. Heavy at times with the chance of hail or isolated thunder.",
+                    "visibility": "Reducing moderate or poor in precipitation. "
+                }                    ],
+        "outlook": {
+            "outlook-time": "2027-01-01T06:00:00+00:00",
+            "head": "Outlook for a further 24 hours until Friday 01/01/2027 06:00",
+            "text": "Fresh to gale force strength northwesterly winds will back westerly and ease fresh to strong on Thursday evening. Weather: Scattered northerly showers will track southwards turning heavy and persistent at times. More persistent rain will move in from the west on Thursday evening."
+        },
+        "swell": "yes",
+        "swell_text":"On Atlantic coasts."
+
+    }
+}
+
+
