@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="https://cap.met.ie/cap-en-style.xsl"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.372.0.261231105004.90e1ceb1-21c8-4856-9588-282ce6b5d029</identifier>
+  <sender>forecasts@met.ie</sender>
+  <sent>2026-12-31T10:50:04+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <incidents></incidents>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Yellow Snow-Ice</event>
+    <responseType>Monitor</responseType>
+    <urgency>Future</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-12-31T10:50:04+00:00</effective>
+    <onset>2027-01-01T03:00:00+00:00</onset>
+    <expires>2027-01-01T08:00:00+00:00</expires>
+    <senderName>Met Éireann</senderName>
+    <headline>Status Yellow - Snow and Ice warning for Limerick, Tipperary, and northern parts of Cork and Waterford</headline>
+    <description>&lt;p&gt;&lt;span data-teams="true"&gt;Rain turning wintry in places.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Be aware of potential impacts:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hazardous travelling conditions&lt;/li&gt;&lt;li&gt;Poor visibility&lt;/li&gt;&lt;li&gt;Travel disruption&lt;/li&gt;&lt;/ul&gt;</description>
+    <instruction></instruction>
+    <web>https://www.met.ie/warnings</web>
+    <contact>forecasts@met.ie</contact>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>2; snow-ice</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>2; yellow; Moderate</value>
+    </parameter>
+    <area>
+      <areaDesc>Cork, Limerick, Tipperary, Waterford</areaDesc>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI16</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI04</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI27</value>
+      </geocode>
+      <geocode>
+        <valueName>FIPS</valueName>
+        <value>EI26</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
