@@ -1,0 +1,36 @@
+{
+    "sea-area-forecast": {
+        "title": "SEA AREA FORECAST",
+        "until":  "2027-01-02T00:00:00+00:00",
+        "issued": "2027-01-01T00:00:00+00:00",
+        "gale-warning": "yes",
+        "small-craft-warning": "yes",
+        "met-sit": {
+            "issued": "0000",
+            "head": "Meteorological Situation at 0000",
+            "text": "<strong>Low pressure of 985hPa to the south of Ireland with embedded fronts. High pressure of 1036hPa lies west of Iberia.</strong>"
+        },
+        "areas": [
+                            {
+                    "area": "for Wicklow Head to Roches Point to Loop Head",
+                    "wind": "West to northwest gale force 8 or strong gale force 9 imminent. Soon becoming northwest force 6 or 7.",
+                    "weather": "Cloudy with rain, heavy at times.",
+                    "visibility": "Reducing moderate or poor in rain."
+                },                            {
+                    "area": "for Loop Head to Malin Head to Wicklow Head and for the Irish Sea",
+                    "wind": "North to northwest force 5 or 6 imminent. Later increasing northerly force 6 or 7 west of Malin Head. ",
+                    "weather": "Cloudy to fair with showers.",
+                    "visibility": "Reducing moderate in showers."
+                }                    ],
+        "outlook": {
+            "outlook-time": "2027-01-03T00:00:00+00:00",
+            "head": "Outlook for a further 24 hours until Sunday 03/01/2027 00:00",
+            "text": "Fresh to strong northerly winds easing moderate from the north Saturday morning. Becoming fresh to strong northwesterly Saturday night. Weather: Cloudy with isolated showers."
+        },
+        "swell": "yes",
+        "swell_text":"On Atlantic coasts, becoming confined to southwestern coasts through Friday."
+
+    }
+}
+
+
