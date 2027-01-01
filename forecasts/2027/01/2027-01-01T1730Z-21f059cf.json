@@ -1,0 +1,36 @@
+{
+    "sea-area-forecast": {
+        "title": "SEA AREA FORECAST",
+        "until":  "2027-01-02T18:00:00+00:00",
+        "issued": "2027-01-01T17:30:00+00:00",
+        "gale-warning": "yes",
+        "small-craft-warning": "yes",
+        "met-sit": {
+            "issued": "1730",
+            "head": "Meteorological Situation at 1730",
+            "text": "Ireland lies in an unstable and strengthening northwest airflow. Showery troughs remain embedded in the flow."
+        },
+        "areas": [
+                            {
+                    "area": "for Mizen Head to Slyne Head to Malin Head",
+                    "wind": "Northwesterly force 5 to 7.  Soon increasing force 6 to gale force 8. Later, gradually decreasing 3 to 5.  Increasing westerly force 5 or 6 in the northwest towards the end of the period.  ",
+                    "weather": "Fair to cloudy with scattered showers, some wintry with the chance of thunderstorms.  ",
+                    "visibility": "Moderate or poor in showers, otherwise good.  "
+                },                            {
+                    "area": "for Malin Head to Wicklow Head to Mizen Head and for the Irish Sea",
+                    "wind": "Northwesterly force 5 or 6.  Later becoming northerly, locally reaching force 7 south of Wicklow Head.  ",
+                    "weather": "Mostly fine away from northern coasts.  Scattered wintry showers developing with isolated thunderstorms.  ",
+                    "visibility": "Mostly good, decreasing moderate or poor in showers.  "
+                }                    ],
+        "outlook": {
+            "outlook-time": "2027-01-03T18:00:00+00:00",
+            "head": "Outlook for a further 24 hours until Sunday 03/01/2027 18:00",
+            "text": "North to northwest winds will become west to northwest during Saturday evening and night, occasionally reaching gale force in north and northwest, later transferring to the Irish Sea.\nWinds will become northwesterly again during Sunday, mainly fresh in strength.\nWeather: Cloudy to fair with well-scattered showers, becoming more frequent in the north for a time on Saturday night. Hail and isolated thunderstorms also."
+        },
+        "swell": "yes",
+        "swell_text":"Southwest coasts today and west and northwest coasts overnight/early Saturday."
+
+    }
+}
+
+
