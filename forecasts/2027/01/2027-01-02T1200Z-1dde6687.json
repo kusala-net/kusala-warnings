@@ -1,0 +1,41 @@
+{
+    "sea-area-forecast": {
+        "title": "SEA AREA FORECAST",
+        "until":  "2027-01-03T12:00:00+00:00",
+        "issued": "2027-01-02T12:00:00+00:00",
+        "gale-warning": "No",
+        "small-craft-warning": "yes",
+        "met-sit": {
+            "issued": "1200",
+            "head": "Meteorological Situation at 1200",
+            "text": "A fresh to strong unstable north to northwest airflow covers Ireland. A weak depression of 1005 hPa 355 nautical miles northwest of Belmullet approaches. It's associated troughs will move southeastwards over Ireland tonight."
+        },
+        "areas": [
+                            {
+                    "area": "for Slyne Head to Rossan Point to Fair Head",
+                    "wind": "Northwesterly force 3 to 5, backing westerly imminent, soon increasing west to southwest force 5 to 7, later veering northwesterly",
+                    "weather": "Scattered showers today. Heavier showers tonight and Sunday morning, some wintry",
+                    "visibility": "Good, decreasing moderate or poor in showers. "
+                },                            {
+                    "area": "for Fair Head to Howth Head to Carnsore Point and for the Irish Sea",
+                    "wind": "North to northwest force 4 or 5, reaching force 6 at first south of Howth Head and on the south Irish Sea, soon backing west to southwest force 4 or 5 and reaching force 6 north of Belfast Lough, later increasing force 6 or 7 for all of the region, veering west to northwest force 5 or 6 on Sunday morning.  ",
+                    "weather": "Fair apart from some showers on the south Irish Sea early this afternoon. Heavier showers moving southwards overnight and on Sunday morning, some wintry. ",
+                    "visibility": "Good, decreasing moderate or poor in showers. "
+                },                            {
+                    "area": "for Carnsore Point to Mizen Head to Slyne Head",
+                    "wind": "North to northwest force 5 or 6, decreasing west to northwest force 4 or 5 imminent, soon backing westerly force 3 to 5, later increasing force 4 to 6, strongest in the west, becoming north to northwest force 4 or 5 by the end of the period. ",
+                    "weather": "Scattered showers on the west coast today. Heavier showers moving southeastwards overnight and on Sunday morning, some wintry. ",
+                    "visibility": "Good, decreasing moderate or poor in showers. "
+                }                    ],
+        "outlook": {
+            "outlook-time": "2027-01-04T12:00:00+00:00",
+            "head": "Outlook for a further 24 hours until Monday 04/01/2027 12:00",
+            "text": "Fresh, gusty north to northwest winds, gradually decreasing light to moderate through Sunday night, gradually backing southerly on Monday morning and increasing strong to gale force on western coasts. Scattered showers for a time, but dying out. Becoming fair on Sunday night."
+        },
+        "swell": "No",
+        "swell_text":""
+
+    }
+}
+
+
